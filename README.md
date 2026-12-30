@@ -1,4 +1,14 @@
-# VibeVision Editz — Streamlit deployment
+# VibeVision Editz
+
+The complete website is in `static/site/`.
+
+## Publish with GitHub Pages
+
+Push to `main` and the Pages workflow will publish `static/site/` at the repository's GitHub Pages URL. In the repository settings, open **Pages** and set **Build and deployment** to **GitHub Actions**.
+
+The deployment workflow is at `.github/workflows/pages.yml`.
+
+## Streamlit deployment
 
 This Streamlit wrapper displays the complete multi-page website. The HTML, CSS, JavaScript, images, and four video files live in `static/site/`; the site's own navigation opens Home, Work, Services, Community, Vision Stories, and Work with Us within the same Streamlit app URL.
 
